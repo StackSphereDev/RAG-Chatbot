@@ -1,0 +1,34 @@
+# FastAPI and Web Server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+motor==3.3.2
+pymongo==4.6.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-decouple==3.8
+
+# Document Processing
+pdfplumber==0.10.3
+PyPDF2==3.0.1
+
+# Vector Store and Embeddings
+faiss-cpu==1.13.2
+sentence-transformers==2.2.2
+numpy>=1.21.0
+
+# LLM Integration
+aiohttp==3.9.1
+requests==2.31.0
+
+# Data Validation
+pydantic==2.5.0
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# Utilities
+python-dotenv==1.0.0
